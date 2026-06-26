@@ -77,7 +77,7 @@ Under all tested parameter combinations, **DBSCAN failed to form any clusters** 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/MSCS_634_Lab_5.git
+   git clone https://github.com/Raghavadv2034/MSCS_634_Lab_5.git
    cd MSCS_634_Lab_5
    ```
 2. Install the required dependencies (preferably in a virtual environment):
